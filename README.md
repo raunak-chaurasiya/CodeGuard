@@ -1,7 +1,6 @@
 # CodeGuard
 
 [![Listed on mdskills](https://img.shields.io/badge/Listed%20on-mdskills-0ea5e9)](https://www.mdskills.ai/skills/codegurd)
-![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
 
 > Don't just write code. Verify it.
 
